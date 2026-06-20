@@ -1,0 +1,13 @@
+TITULO: ANALISIS JURIDICO
+DURACION_INTRO: 3
+
+Hoy analizamos la reforma laboral y sus consecuencias para el mercado de trabajo.
+
+[gesto:adjust_glasses]
+Los datos muestran que la flexibilizacion laboral no genero el empleo prometido.
+
+[gesto:point_forward]
+Veamos los numeros: en 2025 la tasa de desempleo subio 2.3 puntos porcentuales.
+
+[gesto:cross_arms]
+La conclusion es clara: necesitamos politicas mas integrales.

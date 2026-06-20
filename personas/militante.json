@@ -1,0 +1,40 @@
+{
+  "id": "militante",
+  "name": "Carlos",
+  "role": "Militante Politico",
+  "vrm": "assets/models/strawman-base.vrm",
+  "texture": "assets/textures/militante-casual.png",
+  "palette": {
+    "primary": "#c0392b",
+    "secondary": "#2c3e50",
+    "accent": "#f39c12",
+    "background": "#1a1a2e"
+  },
+  "typography": {
+    "titleFont": "Anton",
+    "bodyFont": "Roboto Condensed",
+    "titleWeight": "400",
+    "titleSize": 52,
+    "lowerThirdSize": 24
+  },
+  "voice": {
+    "refAudio": "assets/voices/militante-ref.wav",
+    "speed": 1.1,
+    "cfgStrength": 2.0,
+    "nfeSteps": 32,
+    "removeSilence": true
+  },
+  "animations": {
+    "idle": "assets/animations/idle.glb",
+    "gestures": {
+      "point_forward": "assets/animations/gesture-point.glb",
+      "cross_arms": "assets/animations/gesture-cross-arms.glb"
+    }
+  },
+  "overlay": {
+    "introTitle": "LA VOZ DEL PUEBLO",
+    "introDuration": 3,
+    "lowerThirdName": "Carlos",
+    "lowerThirdRole": "Militante Politico"
+  }
+}

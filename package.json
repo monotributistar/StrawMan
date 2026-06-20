@@ -1,0 +1,32 @@
+{
+  "name": "strawman",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Marioneta 3D para contenido de noticias \u2014 pipeline texto\u2192TTS\u2192animaci\u00f3n\u2192MP4",
+  "scripts": {
+    "render": "tsx src/cli.ts",
+    "check-space": "bash scripts/check-hf-space.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.170.0",
+    "@pixiv/three-vrm": "^3.5.4",
+    "express": "^4.21.0",
+    "puppeteer": "^23.0.0",
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "tsx": "^4.19.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "puppeteer",
+      "esbuild"
+    ]
+  }
+}

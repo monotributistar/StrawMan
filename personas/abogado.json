@@ -1,0 +1,41 @@
+{
+  "id": "abogado",
+  "name": "Dr. Martinez",
+  "role": "Analista Juridico",
+  "vrm": "assets/models/strawman-base.vrm",
+  "texture": "assets/textures/abogado-traje.png",
+  "palette": {
+    "primary": "#1a1a2e",
+    "secondary": "#c9a96e",
+    "accent": "#e94560",
+    "background": "#2c2c3a"
+  },
+  "typography": {
+    "titleFont": "Playfair Display",
+    "bodyFont": "Lato",
+    "titleWeight": "700",
+    "titleSize": 48,
+    "lowerThirdSize": 24
+  },
+  "voice": {
+    "refAudio": "assets/voices/abogado-ref.wav",
+    "speed": 1.0,
+    "cfgStrength": 2.0,
+    "nfeSteps": 32,
+    "removeSilence": true
+  },
+  "animations": {
+    "idle": "assets/animations/idle.glb",
+    "gestures": {
+      "adjust_glasses": "assets/animations/gesture-adjust-glasses.glb",
+      "point_forward": "assets/animations/gesture-point.glb",
+      "cross_arms": "assets/animations/gesture-cross-arms.glb"
+    }
+  },
+  "overlay": {
+    "introTitle": "ANALISIS JURIDICO",
+    "introDuration": 3,
+    "lowerThirdName": "Dr. Martinez",
+    "lowerThirdRole": "Analista Juridico"
+  }
+}

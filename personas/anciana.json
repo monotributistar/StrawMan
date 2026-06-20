@@ -1,0 +1,40 @@
+{
+  "id": "anciana",
+  "name": "Doña Rosa",
+  "role": "Vecina",
+  "vrm": "assets/models/strawman-base.vrm",
+  "texture": "assets/textures/anciana-vestido.png",
+  "palette": {
+    "primary": "#8e44ad",
+    "secondary": "#f5e6cc",
+    "accent": "#e74c3c",
+    "background": "#4a3f5c"
+  },
+  "typography": {
+    "titleFont": "Merriweather",
+    "bodyFont": "Lora",
+    "titleWeight": "700",
+    "titleSize": 44,
+    "lowerThirdSize": 22
+  },
+  "voice": {
+    "refAudio": "assets/voices/anciana-ref.wav",
+    "speed": 0.9,
+    "cfgStrength": 2.0,
+    "nfeSteps": 32,
+    "removeSilence": true
+  },
+  "animations": {
+    "idle": "assets/animations/idle.glb",
+    "gestures": {
+      "adjust_glasses": "assets/animations/gesture-adjust-glasses.glb",
+      "point_forward": "assets/animations/gesture-point.glb"
+    }
+  },
+  "overlay": {
+    "introTitle": "LA VOZ DEL BARRIO",
+    "introDuration": 3,
+    "lowerThirdName": "Doña Rosa",
+    "lowerThirdRole": "Vecina"
+  }
+}

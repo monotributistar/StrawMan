@@ -1,0 +1,40 @@
+{
+  "id": "obrero",
+  "name": "Ramirez",
+  "role": "Construccion",
+  "vrm": "assets/models/strawman-base.vrm",
+  "texture": "assets/textures/obrero-overol.png",
+  "palette": {
+    "primary": "#e67e22",
+    "secondary": "#2c3e50",
+    "accent": "#f1c40f",
+    "background": "#3d3d3d"
+  },
+  "typography": {
+    "titleFont": "Oswald",
+    "bodyFont": "Roboto",
+    "titleWeight": "700",
+    "titleSize": 48,
+    "lowerThirdSize": 24
+  },
+  "voice": {
+    "refAudio": "assets/voices/obrero-ref.wav",
+    "speed": 1.0,
+    "cfgStrength": 2.0,
+    "nfeSteps": 32,
+    "removeSilence": true
+  },
+  "animations": {
+    "idle": "assets/animations/idle.glb",
+    "gestures": {
+      "point_forward": "assets/animations/gesture-point.glb",
+      "cross_arms": "assets/animations/gesture-cross-arms.glb"
+    }
+  },
+  "overlay": {
+    "introTitle": "OBRA EN CONSTRUCCION",
+    "introDuration": 3,
+    "lowerThirdName": "Ramirez",
+    "lowerThirdRole": "Construccion"
+  }
+}
