@@ -18,7 +18,7 @@
     "lowerThirdSize": 24
   },
   "voice": {
-    "refAudio": "assets/voices/obrero-ref.wav",
+    "refAudio": "assets/voices/Diego-ref.wav",
     "speed": 1.0,
     "cfgStrength": 2.0,
     "nfeSteps": 32,

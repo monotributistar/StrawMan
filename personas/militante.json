@@ -18,7 +18,7 @@
     "lowerThirdSize": 24
   },
   "voice": {
-    "refAudio": "assets/voices/militante-ref.wav",
+    "refAudio": "assets/voices/Juan-ref.wav",
     "speed": 1.1,
     "cfgStrength": 2.0,
     "nfeSteps": 32,

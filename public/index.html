@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>StrawMan Render</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      width: 1920px; height: 1080px; overflow: hidden;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+    
+    #container {
+      position: relative;
+      width: 1920px; height: 1080px;
+    }
+    
+    #three-canvas {
+      display: block;
+      width: 1920px; height: 1080px;
+    }
+    
+    /* Overlay styles — positioned over canvas */
+    #overlays {
+      position: absolute; top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none;
+      z-index: 10;
+    }
+    
+    #intro-title {
+      position: absolute; top: 8%; left: 50%; transform: translateX(-50%);
+      opacity: 0; transition: opacity 0.5s ease;
+      text-transform: uppercase; letter-spacing: 4px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+      font-size: 48px; font-weight: 700;
+      text-align: center;
+      white-space: nowrap;
+    }
+    #intro-title.visible { opacity: 1; }
+    
+    #lower-third {
+      position: absolute; bottom: 6%; left: 5%;
+      padding: 12px 24px; border-left: 4px solid;
+      opacity: 0; transition: opacity 0.5s ease;
+      max-width: 60%; font-size: 24px;
+      background: rgba(0,0,0,0.6);
+    }
+    #lower-third .role { opacity: 0.7; }
+    #lower-third.visible { opacity: 1; }
+    
+    /* Loading indicator */
+    #loading {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      color: white; font-size: 24px; z-index: 20;
+    }
+    #loading.hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <canvas id="three-canvas"></canvas>
+    <div id="overlays">
+      <div id="intro-title"></div>
+      <div id="lower-third">
+        <span class="name"></span>
+        <span class="role"></span>
+      </div>
+    </div>
+    <div id="loading">🎭 Cargando StrawMan...</div>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/node_modules/three/build/three.module.js",
+      "three/addons/": "/node_modules/three/examples/jsm/"
+    }
+  }
+  </script>
+  
+  <script type="module" src="render.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
   "id": "anciana",
-  "name": "Doña Rosa",
+  "name": "Do\u00f1a Rosa",
   "role": "Vecina",
   "vrm": "assets/models/strawman-base.vrm",
   "texture": "assets/textures/anciana-vestido.png",
@@ -18,7 +18,7 @@
     "lowerThirdSize": 22
   },
   "voice": {
-    "refAudio": "assets/voices/anciana-ref.wav",
+    "refAudio": "assets/voices/Paulina-ref.wav",
     "speed": 0.9,
     "cfgStrength": 2.0,
     "nfeSteps": 32,
@@ -34,7 +34,7 @@
   "overlay": {
     "introTitle": "LA VOZ DEL BARRIO",
     "introDuration": 3,
-    "lowerThirdName": "Doña Rosa",
+    "lowerThirdName": "Do\u00f1a Rosa",
     "lowerThirdRole": "Vecina"
   }
 }
